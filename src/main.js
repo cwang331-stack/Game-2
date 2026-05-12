@@ -24,7 +24,7 @@ let config = {
     physics: {
         default: "arcade",
         arcade: {
-            debug: true
+            debug: false
         }
     },
     scene: [Menu, Guide, Credits, Level1, Level2, Level3]

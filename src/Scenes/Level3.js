@@ -29,11 +29,11 @@ class Level3 extends Phaser.Scene {
         this.load.setPath("./assets/Level");
         this.load.image("player", "character_squareRed.png");
         this.load.image("particle", "tile_coin.png");
-        this.load.image("enemy", "character_RoundGreen.png");
+        this.load.image("enemy", "character_roundGreen.png");
         this.load.image("eparticle", "character_handGreen.png");
-        this.load.image("enemy2", "character_RoundYellow.png");
+        this.load.image("enemy2", "character_roundYellow.png");
         this.load.image("eparticle2", "character_handYellow.png");
-        this.load.image("enemy3", "character_RoundPurple.png");
+        this.load.image("enemy3", "character_roundPurple.png");
         this.load.image("eparticle3", "character_handPurple.png");
         this.load.image("heart", "tile_heart.png");
     }
